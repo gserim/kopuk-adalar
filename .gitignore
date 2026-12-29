@@ -1,0 +1,12 @@
+# Godot
+.godot/
+.import/
+export_credentials.cfg
+
+# Derlenmiş çıktılar
+*.exe
+*.pck
+*.zip
+
+# Python
+__pycache__/
